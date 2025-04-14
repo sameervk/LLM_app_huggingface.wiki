@@ -1,7 +1,7 @@
 Welcome to the LLM_app_huggingface wiki!
 
 
-# High level approach for development and deployment
+# High level approach for development and deployment of model and API
 
 ## Development
 
