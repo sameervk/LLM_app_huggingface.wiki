@@ -1,7 +1,7 @@
 Welcome to the wiki!
 
 
-# High level approach for development and deployment of model and API
+# High level approach for development and deployment of model using API and on HuggingFace Space
 
 ## Development
 
